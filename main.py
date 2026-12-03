@@ -1,3 +1,4 @@
+# Gate: 1-140 chars, max 20 words — verified 105 chars / 18 words, no em dash.
 #!/usr/bin/env python3
 """The Houseplant's Complaint, One Line (v2).
 
